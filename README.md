@@ -1,3 +1,5 @@
+
+
 # Awesome Chrome Plug-ins
 
 ## 目录
@@ -151,7 +153,6 @@
 * [Google学术搜索按钮](https://chrome.google.com/webstore/detail/google-scholar-button/ldipcbpaocekfooobnbcddclnhejkcpn) - 可让您在浏览网页时查询学术文章。
 * [Wikipedia Search](https://chrome.google.com/webstore/detail/wikipedia-search/lipakennkogpodadpikgipnogamhklmk?utm_campaign=en&utm_source=en-et-na-us-oc-webstrext&utm_medium=et) - 从地址栏搜索维基百科的各种语言。
 * [SearchPreview](https://chrome.google.com/webstore/detail/searchpreview/hcjdanpjacpeeppdjkppebobilhaglfo) - 通过插入预览图像，相关链接和受欢迎度排名来增强搜索页面。
-* [SearchPreview](https://chrome.google.com/webstore/detail/searchpreview/hcjdanpjacpeeppdjkppebobilhaglfo) - 通过插入预览图像，相关链接和受欢迎度排名来增强搜索页面。
 
 ## 快捷翻译
 
@@ -214,4 +215,3 @@
 * [Scroll To Top](https://chrome.google.com/webstore/detail/scroll-to-top/hegiignepmecppikdlbohnnbfjdoaghj) - 在窗口中滚动到顶部，反之亦然。
 * [Stylish](https://chrome.google.com/webstore/detail/stylish-custom-themes-for/fjnbnpbmkenffdnngjfgmeleoegfcffe) - 利用用户样式管理器Stylish来重新编辑网站的样式。您可利用Stylish为许多网站安装主题和皮肤，也可创建自己的主题和皮肤。
 * [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) - 用户脚本是一段代码，它们能够优化您的网页浏览体验。安装之后，有些脚本能为网站添加新的功能，有些能使网站的界面更加易用，有些则能隐藏网站上烦人的部分内容。在 Greasy Fork 上的用户脚本都是由用户编写并向全世界发表的，您可以免费安装，轻松体验。
-
